@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "WrittenOnTheWallII.GraphConjecture392e.conjecture392e.variants.bipartite",
+    "WrittenOnTheWallII.GraphConjecture392e.conjecture392e.variants.tree",
+    "WrittenOnTheWallII.GraphConjecture392e.conjecture392e.variants.unicyclic",
+    "WrittenOnTheWallII.GraphConjecture392e.conjecture392e.variants.cactus",
+    "WrittenOnTheWallII.GraphConjecture392e.conjecture392e.variants.odd_cycles_edge_disjoint",
+    "SimpleGraph.OddCyclesEdgeDisjoint.two_domination_degree_two_bound",
+    "SimpleGraph.OddCyclesEdgeDisjoint.two_domination_prepaid",
+    "SimpleGraph.OddCyclesEdgeDisjoint.two_domination_delete_min",
+    "WrittenOnTheWallII.GraphConjecture395a.conjecture395a.variants.odd_cycles_edge_disjoint"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

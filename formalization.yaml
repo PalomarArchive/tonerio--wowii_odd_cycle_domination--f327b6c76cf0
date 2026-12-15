@@ -1,0 +1,328 @@
+version: v0.4
+project:
+  name: Two matching bounds for 2-domination in graphs with edge-disjoint odd cycles
+  description: We prove Written on the Wall II inequalities 392e and 395a for connected graphs of
+    order greater than two in which distinct odd cycles share no edge. Even cycles may overlap.
+    For any finite simple graph with this cycle condition, choose a set S containing every vertex
+    of degree at most one. The 2-domination number is at most the size of S plus the matching numbers
+    of the graph outside S and the subgraph induced by the degree-two vertices. More generally,
+    the second matching may be taken on any vertex set containing both ends of every edge joining
+    degree-two vertices. Taking S to be the minimum-degree class yields the two restricted inequalities.
+    Both unrestricted statements have counterexamples.
+  authors: ["tonerio"]
+  responsible_maintainers: ["tonerio"]
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 05C69
+  - 05C70
+  - 05C05
+sources:
+- title: Two matching bounds for 2-domination in graphs with edge-disjoint odd cycles
+  type: original-proof
+  relationship: other
+  location: Solution.lean
+  note: This development presents the common bound with prescribed sets S and T and its two restricted
+    WOWII consequences. The four special cases of 392e overlap. No priority claim is made.
+  license: Apache-2.0
+  author_endorsement: n/a
+- title: Written on the Wall II — Conjectures of Graffiti.pc
+  contributors:
+  - name: Ermelinda DeLaViña
+    role: editor
+  id: https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html
+  type: other
+  location: Conjectures 392e and 395a, January 2010
+  relationship: background
+  note: The UHD register and its comments list counterexamples submitted by Yuval Dobzinski on 28
+    November 2026 as pending review on 15 December 2026.
+  license: unknown
+  author_endorsement: not-contacted
+- title: Bounds on the k-domination number of a graph
+  authors:
+  - E. DeLaViña
+  - W. Goddard
+  - M. A. Henning
+  - R. Pepper
+  - E. R. Vaughan
+  id: doi:10.1016/j.aml.2011.01.013
+  type: paper
+  location: Applied Mathematics Letters 24 (2011), 996–998, Theorem 3 with k = 2
+  relationship: background
+  note: At minimum degree at least three the matching number alone bounds 2-domination.
+  license: unknown
+  author_endorsement: not-contacted
+- title: On Representatives of Subsets
+  authors:
+  - Philip Hall
+  id: doi:10.1112/jlms/s1-10.37.26
+  type: paper
+  location: Journal of the London Mathematical Society 10 (1935), 26–30
+  relationship: background
+  note: The bipartite argument applies the marriage theorem separately to the two parts of a minimum
+    cover.
+  license: unknown
+  author_endorsement: n/a
+- title: Graphok és matrixok
+  authors:
+  - Dénes Kőnig
+  id: https://arxiv.org/abs/2009.03780
+  type: paper
+  location: 1931, English translation, Graphs and matrices
+  relationship: background
+  note: The proof derives the needed inequality between a vertex cover and a matching from Hall’s
+    theorem.
+  license: unknown
+  author_endorsement: not-contacted
+- title: Bounds on the 2-domination number in cactus graphs
+  authors:
+  - Mustapha Chellali
+  id: doi:10.7494/opmath.2006.26.1.5
+  type: paper
+  location: Opuscula Mathematica 26 (2006), Theorems 5 and 8
+  relationship: background
+  note: These lower bounds concern total domination and even cycles, or leaves and support vertices.
+  license: unknown
+  author_endorsement: not-contacted
+- title: Subdivided bipartite branches refute two matching bounds for 2-domination
+  authors:
+  - Ronak Patel
+  id: https://github.com/ronak14p/wowii-392e-lean/releases/tag/v1.0.0
+  type: paper
+  location: Theorem 1
+  relationship: background
+  note: Theorem 1 gives an unbounded family. The Lean proof uses the 67-vertex case.
+  license: Apache-2.0
+  author_endorsement: not-contacted
+- title: WOWII Conjecture 395a is false
+  authors:
+  - Derek Blair
+  id: https://github.com/derekblair/math-proofs/blob/dd49bbba2030c155bd85ee289a97ef6cffb68b81/research/graph-conjecture-results-2026-11-25/wowii/WOWII395a.lean
+  type: other
+  location: WOWII395a.not_conjecture395a, math-proofs PR 58, November 2026
+  relationship: background
+  note: A 15-vertex counterexample to unrestricted 395a.
+  license: Apache-2.0
+  author_endorsement: not-contacted
+- title: The Graffiti.pc matching bound for 2-domination in connected graphs
+  authors:
+  - Tomás Correia
+  id: doi:10.5281/zenodo.24844859
+  type: paper
+  location: Theorem 1
+  relationship: background
+  note: 392b has a different correction counting vertices with exactly one neighbour of degree two.
+  license: CC-BY-4.0
+  author_endorsement: not-contacted
+- title: Two matching budgets for vertex-demand domination
+  authors:
+  - Zixuan He
+  id: doi:10.5281/zenodo.24670164
+  type: paper
+  location: Theorem 1
+  relationship: background
+  note: 392d uses a second matching outside the open neighbourhood of the open neighbourhood of
+    the leaves.
+  license: CC-BY-4.0
+  author_endorsement: not-contacted
+- title: Formal refutations of Written on the Wall II 392e and 395a
+  authors:
+  - lukeivers
+  id: https://github.com/lukeivers/wowii-lean4-proofs/tree/eeaddd23946255f084003a4c262abcea69e191e3/WowiiProofs
+  type: other
+  location: WOWII392e.lean and WOWII395a.lean, blockAdj and cexG
+  relationship: background
+  note: The 20-vertex and 15-vertex examples each contain odd 7-cycles sharing an edge.
+  license: unknown
+  author_endorsement: not-contacted
+- title: Written on the Wall II register comments
+  id: https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/comments.json
+  type: other
+  relationship: background
+  location: Entries 392e and 395a, notes of 29 November 2026
+  note: We make no identification between these submissions and other public examples.
+  license: unknown
+  author_endorsement: not-contacted
+related_formalizations:
+- id: https://github.com/google-deepmind/formal-conjectures/blob/91804c04e56b45f7b1a8c398737b9df77a3118d8/FormalConjectures/WrittenOnTheWallII/GraphConjecture392e.lean
+  relationship: builds-on
+  note: Source of the 392e statement and conventions, Apache-2.0. Only Mathlib is imported.
+- id: https://github.com/google-deepmind/formal-conjectures/blob/91804c04e56b45f7b1a8c398737b9df77a3118d8/FormalConjecturesForMathlib/Combinatorics/SimpleGraph/Domination.lean
+  relationship: builds-on
+  note: Source of IsKDominating, kDominationNumber and its upper-bound lemma, Apache-2.0.
+- id: https://github.com/google-deepmind/formal-conjectures/blob/91804c04e56b45f7b1a8c398737b9df77a3118d8/FormalConjecturesForMathlib/Combinatorics/SimpleGraph/Matching.lean
+  relationship: builds-on
+  note: Source of matchingNumber and matching_card_bound, Apache-2.0.
+- id: https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Combinatorics/SimpleGraph/Hall.lean
+  relationship: builds-on
+  note: SimpleGraph.exists_isMatching_of_forall_ncard_le supplies Hall’s theorem. The cover argument
+    is in Solution.lean.
+- id: https://github.com/google-deepmind/formal-conjectures/pull/10155
+  relationship: other
+  note: The minimum-degree-three hypothesis and the odd-cycle hypothesis are incomparable, as witnessed
+    by K4 and the seven-vertex graph in the README.
+- id: https://github.com/ronak14p/wowii-392e-lean
+  relationship: other
+  note: Patel formalizes counterexamples to the unrestricted 392e and 392f bounds.
+- id: https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-12-000003
+  relationship: other
+  note: 392f at minimum degree at least two has a different correction term.
+- id: https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000048
+  relationship: other
+  note: 392b uses a matching after deleting minimum-degree vertices and a different vertex count.
+- id: https://github.com/google-deepmind/formal-conjectures/blob/91804c04e56b45f7b1a8c398737b9df77a3118d8/FormalConjectures/WrittenOnTheWallII/GraphConjecture395a.lean
+  relationship: builds-on
+  note: Mode tie-breaking and the matching bound follow GraphConjecture395a, Apache-2.0.
+- id: https://github.com/derekblair/math-proofs/pull/58
+  relationship: other
+  note: The separate 395a counterexample is not used to derive the positive result.
+- id: https://github.com/lukeivers/wowii-lean4-proofs/blob/eeaddd23946255f084003a4c262abcea69e191e3/WowiiProofs/WOWII392e.lean
+  relationship: other
+  note: The 20-vertex example for 392e fails the odd-cycle hypothesis.
+- id: https://github.com/lukeivers/wowii-lean4-proofs/blob/eeaddd23946255f084003a4c262abcea69e191e3/WowiiProofs/WOWII395a.lean
+  relationship: other
+  note: The 15-vertex example for 395a fails the odd-cycle hypothesis.
+status:
+  scope: Nine proved declarations in Solution.lean. Three general estimates, two restricted WOWII
+    statements and four special cases of 392e. The nine placeholders in Challenge.lean specify the
+    comparison targets. The sharpness examples are informal.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+  main_results:
+  - declaration: SimpleGraph.OddCyclesEdgeDisjoint.two_domination_prepaid
+    file: Solution.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Quot.sound
+    - Classical.choice
+  - declaration: SimpleGraph.OddCyclesEdgeDisjoint.two_domination_degree_two_bound
+    file: Solution.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Quot.sound
+    - Classical.choice
+  - declaration: SimpleGraph.OddCyclesEdgeDisjoint.two_domination_delete_min
+    file: Solution.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Quot.sound
+    - Classical.choice
+  - declaration: WrittenOnTheWallII.GraphConjecture392e.conjecture392e.variants.odd_cycles_edge_disjoint
+    file: Solution.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Quot.sound
+    - Classical.choice
+  - declaration: WrittenOnTheWallII.GraphConjecture395a.conjecture395a.variants.odd_cycles_edge_disjoint
+    file: Solution.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Quot.sound
+    - Classical.choice
+  - declaration: WrittenOnTheWallII.GraphConjecture392e.conjecture392e.variants.bipartite
+    file: Solution.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Quot.sound
+    - Classical.choice
+  - declaration: WrittenOnTheWallII.GraphConjecture392e.conjecture392e.variants.tree
+    file: Solution.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Quot.sound
+    - Classical.choice
+  - declaration: WrittenOnTheWallII.GraphConjecture392e.conjecture392e.variants.unicyclic
+    file: Solution.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Quot.sound
+    - Classical.choice
+  - declaration: WrittenOnTheWallII.GraphConjecture392e.conjecture392e.variants.cactus
+    file: Solution.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Quot.sound
+    - Classical.choice
+automation:
+  methods:
+  - method: agent
+    framework: Antigravity
+    models:
+    - gemini-4-carbon
+    tool_setup: Developed the initial vertex-cover argument with leaves and the reduction for bipartite
+      graphs and trees.
+  - method: agent
+    framework: Antigravity
+    models:
+    - gemini-4-neon
+    tool_setup: Extended the argument to unicyclic graphs and cacti by deleting selected edges of
+      odd cycles.
+  - method: agent
+    framework: Antigravity
+    models:
+    - gemini-4-hydrogen
+    tool_setup: Formalized the four 392e special cases in Lean with Mathlib, including the derivation
+      of the bipartite cover inequality from Hall’s theorem.
+  - method: agent
+    framework: OpenAI Codex
+    models:
+    - gpt-6.3-astra
+    tool_setup: Ported the special cases to Lean 4.36.0, separated the challenge and solution, checked
+      the axioms and ran kernel replays.
+  - method: agent
+    framework: OpenAI Codex
+    models:
+    - gpt-6.3-astra
+    tool_setup: Generalized the deletion argument to edge-disjoint odd cycles, proved the bound
+      for prescribed sets S and T, and derived the joint 392e and 395a variants.
+  - method: agent
+    framework: OpenAI Codex
+    models:
+    - gpt-6.3-astra
+    tool_setup: Reviewed the statements and prior work, contributed the disjoint-triangle cactus
+      and the seven-vertex sharpness example, and checked the latter by exhaustive enumeration.
+  - method: agent
+    framework: OpenAI Codex
+    models:
+    - gpt-6.3-astra
+    tool_setup: Prepared the final exposition and metadata, checked correspondence with Formal Conjectures,
+      and ran the final build, declaration audit, three-kernel checks and negative controls.
+  notes: The mathematical scoping, proof development, Lean 4.36 formalization, and multi-kernel
+    verification were carried out in human-directed AI-assisted sessions (tonerio directing AI coding
+    agents). The Gemini identifiers are the model IDs recorded by the session launcher. More specific
+    backend revisions for those runs were not recorded.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex (gpt-6.3-astra)
+  notes: Separate sessions examined the proof, hypotheses, examples and sources. The local Lean
+    4.36.0 build passed with warnings treated as errors. The audit covered all 128 solution declarations.
+    Leanchecker and Comparator passed for the solution, with the nine target statements checked
+    against the challenge. Lean, con-ron and nanoda accepted the original export and failed on each
+    of nine corrupted proofs. Comparator rejected nine altered statements and an altered cycle predicate.
+    The local replay ran without Bubblewrap. No independent human review or hosted verification
+    is claimed.
